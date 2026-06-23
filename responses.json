@@ -1,0 +1,134 @@
+{
+"exam_stress": {
+"responses": [
+"It sounds like exams are putting you under a lot of pressure. Try breaking revision into smaller chunks instead of thinking about everything at once.",
+"Exam stress can build up quickly. A short plan with one small task at a time can make things feel more manageable.",
+"That sounds exhausting. Try focusing on what you can do today rather than everything still left to do."
+],
+"suggestions": [
+"Make a short revision plan for today.",
+"Take a 5 to 10 minute break and then restart with one task.",
+"Speak to a teacher if the pressure is becoming too much."
+]
+},
+"bullying": {
+"responses": [
+"I'm sorry you're dealing with that. Bullying is not your fault.",
+"That sounds really difficult. Nobody deserves to be treated that way.",
+"What you're describing sounds harmful, and you should not have to deal with it alone."
+],
+"suggestions": [
+"Save evidence if it is happening online.",
+"Tell a trusted adult or teacher.",
+"Stay near supportive people where possible."
+]
+},
+"discrimination": {
+"responses": [
+"That sounds serious. Discrimination should never be ignored.",
+"I'm sorry that happened. You deserve respect and fair treatment.",
+"What you described is not okay, and it matters."
+],
+"suggestions": [
+"Report it to a trusted member of staff.",
+"Write down what happened in case you need to explain it later.",
+"Speak to a trusted adult for support."
+]
+},
+"low_confidence": {
+"responses": [
+"Low confidence can build up over time, but it does not define you.",
+"It sounds like you're being very hard on yourself.",
+"That kind of self-doubt can feel heavy, but it can improve gradually."
+],
+"suggestions": [
+"Write down one thing you did well today.",
+"Challenge one harsh thought with a fairer one.",
+"Speak to someone supportive instead of keeping it all in."
+]
+},
+"loneliness": {
+"responses": [
+"Feeling alone can be really painful.",
+"That sounds isolating, and I'm sorry you're going through it.",
+"Being left out can affect you more than people realise."
+],
+"suggestions": [
+"Try reaching out to one person you trust.",
+"Sit near someone familiar at school if you can.",
+"Talk to a teacher or adult if this has been going on for a while."
+]
+},
+"friendship_problems": {
+"responses": [
+"Friendship problems can be really draining.",
+"That sounds upsetting. Problems with friends can affect everything else too.",
+"It makes sense that this is bothering you."
+],
+"suggestions": [
+"Think about whether a calm conversation could help.",
+"Give yourself space before replying if emotions are high.",
+"Talk it through with someone you trust first."
+]
+},
+"motivation": {
+"responses": [
+"Lack of motivation can make even small tasks feel massive.",
+"That sounds mentally draining. Starting is often the hardest part.",
+"You do not need to fix everything at once."
+],
+"suggestions": [
+"Pick one very small task and do only that.",
+"Set a timer for 10 minutes and begin there.",
+"Remove one distraction before starting."
+]
+},
+"family_pressure": {
+"responses": [
+"Pressure from family can feel overwhelming.",
+"That sounds like a lot to carry.",
+"When expectations feel constant, it can become exhausting."
+],
+"suggestions": [
+"Talk to a trusted adult about the pressure you feel.",
+"Write down exactly what is stressing you so it is clearer.",
+"Try explaining calmly how the pressure is affecting you."
+]
+},
+"urgent_support": {
+"responses": [
+"I'm really sorry you're feeling this overwhelmed right now.",
+"It sounds like you need real support right now, not to deal with this alone.",
+"What you're saying sounds urgent, and your safety matters."
+],
+"suggestions": [
+"Please contact a trusted adult right now.",
+"If you are in immediate danger, call emergency services now.",
+"Stay with or near someone safe if possible."
+]
+},
+"anxiety": {
+"responses": [
+"It sounds like you're dealing with a lot of worry right now.",
+"Anxiety can make even small problems feel much bigger than they are.",
+"That sounds stressful. It might help to focus on one thing at a time instead of everything at once."
+],
+"suggestions": [
+"Take a few slow breaths and focus on your surroundings.",
+"Try writing down what is worrying you most.",
+"Speak to someone you trust about how you're feeling."
+]
+},
+"academic_pressure": {
+"responses": [
+"Academic pressure can become overwhelming when expectations feel constant.",
+"It sounds like you're carrying a lot of responsibility on your shoulders.",
+"Feeling pressured by school does not mean you're failing."
+],
+"suggestions": [
+"Break large tasks into smaller pieces.",
+"Focus on progress rather than perfection.",
+"Speak to a teacher if the workload is becoming difficult to manage."
+]
+}
+}

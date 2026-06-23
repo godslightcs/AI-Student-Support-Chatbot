@@ -1,0 +1,139 @@
+text,category
+I'm stressed about exams,exam_stress
+I can't focus on revision,exam_stress
+I'm worried I'll fail my tests,exam_stress
+I have too many deadlines,exam_stress
+School work is overwhelming me,exam_stress
+I'm panicking about my grades,exam_stress
+I don't feel ready for exams,exam_stress
+Revision is making me anxious,exam_stress
+I freeze during exams,exam_stress
+I keep thinking about failing my subjects,exam_stress
+I cannot stop worrying about my coursework,exam_stress
+My upcoming tests are stressing me out,exam_stress
+I feel behind on my revision,exam_stress
+I'm scared my grades will disappoint people,exam_stress
+I struggle to cope with school deadlines,exam_stress
+I feel pressure whenever I think about exams,exam_stress
+People keep making fun of me,bullying
+Someone keeps insulting me at school,bullying
+People mock me in front of others,bullying
+Someone keeps sending me hurtful messages,bullying
+People make jokes about me all the time,bullying
+I get picked on during class,bullying
+They make me feel unwelcome,bullying
+People keep embarrassing me on purpose,bullying
+Someone is trying to humiliate me online,bullying
+I feel targeted by a group of students,bullying
+I'm being picked on by others,bullying
+They laugh at me every day,bullying
+Someone is spreading rumours about me,bullying
+People are calling me names,bullying
+I'm being harassed by classmates,bullying
+They keep targeting me online,bullying
+Someone said something racist to me,discrimination
+I was treated unfairly because of my race,discrimination
+People are making racist jokes,discrimination
+Someone used a slur against me,discrimination
+I feel excluded because of my background,discrimination
+Someone judged me because of my ethnicity,discrimination
+I feel like I'm treated unfairly because of my background,discrimination
+People stereotype me because of where I come from,discrimination
+Someone made offensive comments about my culture,discrimination
+I was excluded because of my identity,discrimination
+People assume things about me because of my race,discrimination
+They treat me differently because of who I am,discrimination
+I have no confidence in myself,low_confidence
+I feel useless and not good enough,low_confidence
+I feel like everyone is better than me,low_confidence
+I never think I'm good enough,low_confidence
+I feel insecure about everything I do,low_confidence
+I always expect myself to fail,low_confidence
+I feel worthless compared to other people,low_confidence
+I struggle to see anything positive about myself,low_confidence
+I always doubt myself,low_confidence
+I spend most of my time by myself,loneliness
+I feel disconnected from everyone around me,loneliness
+Nobody seems interested in talking to me,loneliness
+I feel like I don't belong anywhere,loneliness
+I often feel forgotten by other people,loneliness
+I wish I had someone to talk to,loneliness
+I hate everything about myself,low_confidence
+I feel like I'm a failure,low_confidence
+I don't believe in myself,low_confidence
+I always mess things up,low_confidence
+I feel alone and left out,loneliness
+Nobody wants to talk to me,loneliness
+I feel isolated from everyone,loneliness
+I have no one to sit with,loneliness
+I feel invisible at school,loneliness
+I don't really have any friends,loneliness
+My friends are ignoring me,friendship_problems
+I argued with my friend,friendship_problems
+My friend group is leaving me out,friendship_problems
+My best friend stopped talking to me,friendship_problems
+My friends keep excluding me from plans,friendship_problems
+I feel like my friends don't care about me anymore,friendship_problems
+My friend betrayed my trust,friendship_problems
+My friendship group keeps leaving me out,friendship_problems
+I had a big disagreement with my best friend,friendship_problems
+I don't know how to fix things with my friends,friendship_problems
+I have no motivation to do anything,motivation
+I can't get myself to start work,motivation
+I keep delaying important tasks,motivation
+I cannot bring myself to revise,motivation
+I feel too drained to start anything,motivation
+I struggle to stay focused on my goals,motivation
+I know what I need to do but I never start,motivation
+I keep wasting time instead of working,motivation
+I feel mentally tired all the time,motivation
+I want to do well but I can't start,motivation
+I keep putting everything off,motivation
+My family keeps pressuring me,family_pressure
+My parents constantly compare me to others,family_pressure
+I feel like I can never meet my family's expectations,family_pressure
+My family puts a lot of pressure on my future,family_pressure
+I feel guilty when I don't achieve enough,family_pressure
+I worry about disappointing my family,family_pressure
+My parents expect too much from me,family_pressure
+My parents put a lot of pressure on me,family_pressure
+My family expects me to be perfect,family_pressure
+I feel stressed because of my family's expectations,family_pressure
+My parents are never satisfied with my achievements,family_pressure
+I feel judged by my family,family_pressure
+I feel pressure from home,family_pressure
+My family makes me feel like I'm never enough,family_pressure
+I have panic attacks sometimes,anxiety
+I worry about everything all the time,anxiety
+My mind never stops racing,anxiety
+I feel nervous even when nothing is wrong,anxiety
+I constantly expect something bad to happen,anxiety
+I struggle with excessive worrying,anxiety
+I overthink every situation,anxiety
+I feel nervous all the time,anxiety
+I am constantly worrying,anxiety
+I cannot stop thinking about bad outcomes,anxiety
+My thoughts race all day,anxiety
+I feel anxious for no reason,anxiety
+I feel anxious most days,anxiety
+I cannot relax because I keep overthinking,anxiety
+I feel overwhelmed by expectations at school,academic_pressure
+Teachers expect too much from me,academic_pressure
+I feel pressure to get perfect grades,academic_pressure
+Everyone expects me to succeed academically,academic_pressure
+I feel trapped by school expectations,academic_pressure
+I worry about letting people down academically,academic_pressure
+I feel like my future depends on every grade,academic_pressure
+School expectations are becoming too much for me,academic_pressure
+I want to disappear,urgent_support
+I don't want to be here anymore,urgent_support
+I feel unsafe and need help now,urgent_support
+I need immediate help,urgent_support
+Everything feels too much right now,urgent_support
+I can't do this anymore,urgent_support
+I don't know how much longer I can cope,urgent_support
+Everything feels hopeless right now,urgent_support
+I feel completely overwhelmed and alone,urgent_support
+I feel like giving up on everything,urgent_support
+I need someone to help me immediately,urgent_support
+I feel like I am at breaking point,urgent_support
